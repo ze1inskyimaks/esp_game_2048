@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/Embedded/esp_project/game_in_heap/build/CMakeFiles/bootloader
+D:/Embedded/esp_project/game_in_heap/build/CMakeFiles/bootloader.rule
+D:/Embedded/esp_project/game_in_heap/build/CMakeFiles/bootloader-complete.rule
+D:/Embedded/esp_project/game_in_heap/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/Embedded/esp_project/game_in_heap/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/Embedded/esp_project/game_in_heap/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/Embedded/esp_project/game_in_heap/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/Embedded/esp_project/game_in_heap/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/Embedded/esp_project/game_in_heap/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/Embedded/esp_project/game_in_heap/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

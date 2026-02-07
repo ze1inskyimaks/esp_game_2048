@@ -1,0 +1,2 @@
+source D:/Embedded/esp_project/game_in_heap/build/gdbinit/symbols
+source D:/Embedded/esp_project/game_in_heap/build/gdbinit/connect

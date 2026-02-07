@@ -1,0 +1,101 @@
+Command: C:\Users\autoh\.espressif\python_env\idf6.0_py3.13_env\Scripts\python.exe D:\Embedded\esp\esp-idf\tools/idf_monitor.py -p COM9 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace D:\Embedded\esp_project\game_in_heap\build\game_in_heap.elf D:\Embedded\esp_project\game_in_heap\build\bootloader\bootloader.elf --force-color -m 'C:\Users\autoh\.espressif\python_env\idf6.0_py3.13_env\Scripts\python.exe' 'D:\Embedded\esp\esp-idf\tools\idf.py'
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM9 instead...[0m
+[0;33m--- esp-idf-monitor 1.8.0 on \\.\COM9 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x4004c51e: [0;33muart_rx_one_char[0m[0m in [0;32mROM[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m40[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x42013e9e: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1258[0m
+[0m--- 0x42013dd0: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1253[0m
+[0m--- 0x4005890e: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'D:\\Embedded\\esp_project\\game_in_heap\\build\\game_in_heap.elf', '-ex', 'add-symbol-file D:\\Embedded\\esp_project\\game_in_heap\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\autoh\\AppData\\Local\\Temp\\tmpz70qwydi"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "D:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf"\r\nD:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\autoh\\AppData\\Local\\Temp\\tmpz70qwydi\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x40384a34: [0;33mesp_restart_noos[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m116[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m40[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x42013e9e: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1258[0m
+[0m--- 0x42013dd0: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1253[0m
+[0m--- 0x4005890e: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'D:\\Embedded\\esp_project\\game_in_heap\\build\\game_in_heap.elf', '-ex', 'add-symbol-file D:\\Embedded\\esp_project\\game_in_heap\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\autoh\\AppData\\Local\\Temp\\tmpfppm5g_7"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "D:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf"\r\nD:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\autoh\\AppData\\Local\\Temp\\tmpfppm5g_7\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x40384a34: [0;33mesp_restart_noos[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m116[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m40[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x42013e9e: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1258[0m
+[0m--- 0x42013dd0: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1253[0m
+[0m--- 0x4005890e: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'D:\\Embedded\\esp_project\\game_in_heap\\build\\game_in_heap.elf', '-ex', 'add-symbol-file D:\\Embedded\\esp_project\\game_in_heap\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\autoh\\AppData\\Local\\Temp\\tmp3e5slqdr"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "D:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf"\r\nD:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\autoh\\AppData\\Local\\Temp\\tmp3e5slqdr\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x40384a34: [0;33mesp_restart_noos[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m116[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m40[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x42013e9e: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1258[0m
+[0m--- 0x42013dd0: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1253[0m
+[0m--- 0x4005890e: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'D:\\Embedded\\esp_project\\game_in_heap\\build\\game_in_heap.elf', '-ex', 'add-symbol-file D:\\Embedded\\esp_project\\game_in_heap\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\autoh\\AppData\\Local\\Temp\\tmp19bd7vaf"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "D:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf"\r\nD:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\autoh\\AppData\\Local\\Temp\\tmp19bd7vaf\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x40384a34: [0;33mesp_restart_noos[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m116[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m40[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x42013e9e: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1258[0m
+[0m--- 0x42013dd0: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1253[0m
+[0m--- 0x4005890e: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'D:\\Embedded\\esp_project\\game_in_heap\\build\\game_in_heap.elf', '-ex', 'add-symbol-file D:\\Embedded\\esp_project\\game_in_heap\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\autoh\\AppData\\Local\\Temp\\tmp3gm8rndd"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "D:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf"\r\nD:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\autoh\\AppData\\Local\\Temp\\tmp3gm8rndd\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x40384a34: [0;33mesp_restart_noos[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m116[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m40[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x42013e9e: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1258[0m
+[0m--- 0x42013dd0: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1253[0m
+[0m--- 0x4005890e: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'D:\\Embedded\\esp_project\\game_in_heap\\build\\game_in_heap.elf', '-ex', 'add-symbol-file D:\\Embedded\\esp_project\\game_in_heap\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\autoh\\AppData\\Local\\Temp\\tmpk7834yw1"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "D:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf"\r\nD:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\autoh\\AppData\\Local\\Temp\\tmpk7834yw1\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x40384a34: [0;33mesp_restart_noos[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m116[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m40[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x42013e9e: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1258[0m
+[0m--- 0x42013dd0: [0;33mi2c_master_multi_buffer_transmit[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_driver_i2c/i2c_master.c[0m[0m:[1;31m1253[0m
+[0m--- 0x4005890e: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'D:\\Embedded\\esp_project\\game_in_heap\\build\\game_in_heap.elf', '-ex', 'add-symbol-file D:\\Embedded\\esp_project\\game_in_heap\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\autoh\\AppData\\Local\\Temp\\tmpq05bph0i"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "D:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf"\r\nD:Embeddedesp_projectgame_in_heapbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\autoh\\.espressif\\python_env\\idf6.0_py3.13_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\autoh\\AppData\\Local\\Temp\\tmpq05bph0i\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x40384a34: [0;33mesp_restart_noos[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m116[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m40[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mD:/Embedded/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m

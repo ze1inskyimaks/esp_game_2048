@@ -1,0 +1,232 @@
+Command: C:\Users\autoh\.espressif\python_env\idf6.0_py3.13_env\Scripts\python.exe D:\Embedded\esp\esp-idf\tools/idf_monitor.py -p COM9 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace D:\Embedded\esp_project\game_in_heap\build\game_in_heap.elf D:\Embedded\esp_project\game_in_heap\build\bootloader\bootloader.elf --force-color -m 'C:\Users\autoh\.espressif\python_env\idf6.0_py3.13_env\Scripts\python.exe' 'D:\Embedded\esp\esp-idf\tools\idf.py'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4004c98a
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5830,len:0x15c4
+load:0x403cbf10,len:0xc6c
+load:0x403ce710,len:0x2fc4
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v6.0-dev-2810-g800f141f94 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jan 20 2026 13:39:47[0m
+[0;32mI (25) boot: chip revision: v0.4[0m
+[0;32mI (26) boot: efuse block revision: v1.3[0m
+[0;32mI (30) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (34) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (37) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Enabling RNG early entropy source...[0m
+[0;32mI (45) boot: Partition Table:[0m
+[0;32mI (48) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (54) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (61) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (67) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (74) boot: End of partition table[0m
+[0;32mI (77) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=09cd4h ( 40148) map[0m
+[0;32mI (91) esp_image: segment 1: paddr=00019cfc vaddr=3fc8b200 size=015a0h (  5536) load[0m
+[0;32mI (93) esp_image: segment 2: paddr=0001b2a4 vaddr=40380000 size=04d74h ( 19828) load[0m
+[0;32mI (103) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=1acb0h (109744) map[0m
+[0;32mI (124) esp_image: segment 4: paddr=0003acd8 vaddr=40384d74 size=06444h ( 25668) load[0m
+[0;32mI (129) esp_image: segment 5: paddr=00041124 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (133) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (133) boot: Disabling RNG early entropy source...[0m
+[0;32mI (149) cpu_start: Unicore app[0m
+[0;32mI (157) cpu_start: GPIO 20 and 21 are used as console UART I/O pins[0m
+[0;32mI (158) cpu_start: Pro cpu start user code[0m
+[0;32mI (158) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (160) app_init: Application information:[0m
+[0;32mI (163) app_init: Project name:     game_in_heap[0m
+[0;32mI (168) app_init: App version:      1[0m
+[0;32mI (171) app_init: Compile time:     Jan 21 2026 15:28:34[0m
+[0;32mI (176) app_init: ELF file SHA256:  ca74eb279...[0m
+[0;32mI (180) app_init: ESP-IDF:          v6.0-dev-2810-g800f141f94[0m
+[0;32mI (186) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (190) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (194) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (198) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (204) heap_init: At 3FC8D670 len 00032990 (202 KiB): RAM[0m
+[0;32mI (209) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (215) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (221) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (227) spi_flash: detected chip: generic[0m
+[0;32mI (230) spi_flash: flash io: dio[0m
+[0;33mW (233) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (245) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (255) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (261) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (268) main_task: Started on CPU0[0m
+[0;32mI (268) main_task: Calling app_main()[0m
+[0;32mI (1318) SSD1306: INTERFACE is i2c[0m
+[0;32mI (1318) SSD1306: CONFIG_SDA_GPIO=0[0m
+[0;32mI (1318) SSD1306: CONFIG_SCL_GPIO=1[0m
+[0;32mI (1318) SSD1306: CONFIG_RESET_GPIO=-1[0m
+[0;32mI (2548) SSD1306: -_-[0m
+[0;32mI (3778) SSD1306: -_-[0m
+[0;32mI (5008) SSD1306: -_-[0m
+[0;32mI (6238) SSD1306: -_-[0m
+[0;32mI (7468) SSD1306: -_-[0m
+[0;32mI (8698) SSD1306: -_-[0m
+[0;32mI (9928) SSD1306: -_-[0m
+[0;32mI (11158) SSD1306: -_-[0m
+[0;32mI (12388) SSD1306: -_-[0m
+[0;32mI (13618) SSD1306: -_-[0m
+[0;32mI (14848) SSD1306: -_-[0m
+[0;32mI (16078) SSD1306: -_-[0m
+[0;32mI (17308) SSD1306: -_-[0m
+[0;32mI (18538) SSD1306: -_-[0m
+[0;32mI (19768) SSD1306: -_-[0m
+[0;32mI (20998) SSD1306: -_-[0m
+[0;32mI (22228) SSD1306: -_-[0m
+[0;32mI (23458) SSD1306: -_-[0m
+[0;32mI (24688) SSD1306: -_-[0m
+[0;32mI (25918) SSD1306: -_-[0m
+[0;32mI (27148) SSD1306: -_-[0m
+[0;32mI (28378) SSD1306: -_-[0m
+[0;32mI (29608) SSD1306: -_-[0m
+[0;32mI (30838) SSD1306: -_-[0m
+[0;32mI (32068) SSD1306: -_-[0m
+[0;32mI (33298) SSD1306: -_-[0m
+[0;32mI (34528) SSD1306: -_-[0m
+[0;32mI (35758) SSD1306: -_-[0m
+[0;32mI (36988) SSD1306: -_-[0m
+[0;32mI (38218) SSD1306: -_-[0m
+[0;32mI (39448) SSD1306: -_-[0m
+[0;32mI (40678) SSD1306: -_-[0m
+[0;32mI (41908) SSD1306: -_-[0m
+[0;32mI (43138) SSD1306: -_-[0m
+[0;32mI (44368) SSD1306: -_-[0m
+[0;32mI (45598) SSD1306: -_-[0m
+[0;32mI (46828) SSD1306: -_-[0m
+[0;32mI (48058) SSD1306: -_-[0m
+[0;32mI (49288) SSD1306: -_-[0m
+[0;32mI (50518) SSD1306: -_-[0m
+[0;32mI (51748) SSD1306: -_-[0m
+[0;32mI (52978) SSD1306: -_-[0m
+[0;32mI (54208) SSD1306: -_-[0m
+[0;32mI (55438) SSD1306: -_-[0m
+[0;32mI (56668) SSD1306: -_-[0m
+[0;32mI (57898) SSD1306: -_-[0m
+[0;32mI (59128) SSD1306: -_-[0m
+[0;32mI (60358) SSD1306: -_-[0m
+[0;32mI (61588) SSD1306: -_-[0m
+[0;32mI (62818) SSD1306: -_-[0m
+[0;32mI (64048) SSD1306: -_-[0m
+[0;32mI (65278) SSD1306: -_-[0m
+[0;32mI (66508) SSD1306: -_-[0m
+[0;32mI (67738) SSD1306: -_-[0m
+[0;32mI (68968) SSD1306: -_-[0m
+[0;32mI (70198) SSD1306: -_-[0m
+[0;32mI (71428) SSD1306: -_-[0m
+[0;32mI (72658) SSD1306: -_-[0m
+[0;32mI (73888) SSD1306: -_-[0m
+[0;32mI (75118) SSD1306: -_-[0m
+[0;32mI (76348) SSD1306: -_-[0m
+[0;32mI (77578) SSD1306: -_-[0m
+[0;32mI (78808) SSD1306: -_-[0m
+[0;32mI (80038) SSD1306: -_-[0m
+[0;32mI (81268) SSD1306: -_-[0m
+[0;32mI (82498) SSD1306: -_-[0m
+[0;32mI (83728) SSD1306: -_-[0m
+[0;32mI (84958) SSD1306: -_-[0m
+[0;32mI (86188) SSD1306: -_-[0m
+[0;32mI (87418) SSD1306: -_-[0m
+[0;32mI (88648) SSD1306: -_-[0m
+[0;32mI (89878) SSD1306: -_-[0m
+[0;32mI (91108) SSD1306: -_-[0m
+[0;32mI (92338) SSD1306: -_-[0m
+[0;32mI (93568) SSD1306: -_-[0m
+[0;32mI (94798) SSD1306: -_-[0m
+[0;32mI (96028) SSD1306: -_-[0m
+[0;32mI (97258) SSD1306: -_-[0m
+[0;32mI (98488) SSD1306: -_-[0m
+[0;32mI (99718) SSD1306: -_-[0m
+[0;32mI (100948) SSD1306: -_-[0m
+[0;32mI (102178) SSD1306: -_-[0m
+[0;32mI (103408) SSD1306: -_-[0m
+[0;32mI (104638) SSD1306: -_-[0m
+[0;32mI (105868) SSD1306: -_-[0m
+[0;32mI (107098) SSD1306: -_-[0m
+[0;32mI (108328) SSD1306: -_-[0m
+[0;32mI (109558) SSD1306: -_-[0m
+[0;32mI (110788) SSD1306: -_-[0m
+[0;32mI (112018) SSD1306: -_-[0m
+[0;32mI (113248) SSD1306: -_-[0m
+[0;32mI (114478) SSD1306: -_-[0m
+[0;32mI (115708) SSD1306: -_-[0m
+[0;32mI (116938) SSD1306: -_-[0m
+[0;32mI (118168) SSD1306: -_-[0m
+[0;32mI (119398) SSD1306: -_-[0m
+[0;32mI (120628) SSD1306: -_-[0m
+[0;32mI (121858) SSD1306: -_-[0m
+[0;32mI (123088) SSD1306: -_-[0m
+[0;32mI (124318) SSD1306: -_-[0m
+[0;32mI (125548) SSD1306: -_-[0m
+[0;32mI (126778) SSD1306: -_-[0m
+[0;32mI (128008) SSD1306: -_-[0m
+[0;32mI (129238) SSD1306: -_-[0m
+[0;32mI (130468) SSD1306: -_-[0m
+[0;32mI (131698) SSD1306: -_-[0m
+[0;32mI (132928) SSD1306: -_-[0m
+[0;32mI (134158) SSD1306: -_-[0m
+[0;32mI (135388) SSD1306: -_-[0m
+[0;32mI (136618) SSD1306: -_-[0m
+[0;32mI (137848) SSD1306: -_-[0m
+[0;32mI (139078) SSD1306: -_-[0m
+[0;32mI (140308) SSD1306: -_-[0m
+[0;32mI (141538) SSD1306: -_-[0m
+[0;32mI (142768) SSD1306: -_-[0m
+[0;32mI (143998) SSD1306: -_-[0m
+[0;32mI (145228) SSD1306: -_-[0m
+[0;32mI (146458) SSD1306: -_-[0m
+[0;32mI (147688) SSD1306: -_-[0m
+[0;32mI (148918) SSD1306: -_-[0m
+[0;32mI (150148) SSD1306: -_-[0m
+[0;32mI (151378) SSD1306: -_-[0m
+[0;32mI (152608) SSD1306: -_-[0m
+[0;32mI (153838) SSD1306: -_-[0m
+[0;32mI (155068) SSD1306: -_-[0m
+[0;32mI (156298) SSD1306: -_-[0m
+[0;32mI (157528) SSD1306: -_-[0m
+[0;32mI (158758) SSD1306: -_-[0m
+[0;32mI (159988) SSD1306: -_-[0m
+[0;32mI (161218) SSD1306: -_-[0m
+[0;32mI (162448) SSD1306: -_-[0m
+[0;32mI (163678) SSD1306: -_-[0m
+[0;32mI (164908) SSD1306: -_-[0m
+[0;32mI (166138) SSD1306: -_-[0m
+[0;32mI (167368) SSD1306: -_-[0m
+[0;32mI (168598) SSD1306: -_-[0m
+[0;32mI (169828) SSD1306: -_-[0m
+[0;32mI (171058) SSD1306: -_-[0m
+[0;32mI (172288) SSD1306: -_-[0m
+[0;32mI (173518) SSD1306: -_-[0m
+[0;32mI (174748) SSD1306: -_-[0m
+[0;32mI (175978) SSD1306: -_-[0m
+[0;32mI (177208) SSD1306: -_-[0m
+[0;32mI (178438) SSD1306: -_-[0m
+[0;32mI (179668) SSD1306: -_-[0m
+[0;32mI (180898) SSD1306: -_-[0m
+[0;32mI (182128) SSD1306: -_-[0m
+[0;32mI (183358) SSD1306: -_-[0m
+[0;32mI (184588) SSD1306: -_-[0m
+[0;32mI (185818) SSD1306: -_-[0m
+[0;32mI (187048) SSD1306: -_-[0m
+[0;32mI (188278) SSD1306: -_-[0m
+[0;32mI (189508) SSD1306: -_-[0m
+[0;32mI (190738) SSD1306: -_-[0m
+[0;32mI (191968) SSD1306: -_-[0m
+[0;32mI (193198) SSD1306: -_-[0m
+[0;32mI (194428) SSD1306: -_-[0m
+[0;32mI (195658) SSD1306: -_-[0m
+[0;32mI (196888) SSD1306: -_-[0m
+[0;32mI (198118) SSD1306: -_-[0m
+[0;32mI (199348) SSD1306: -_-[0m
+[0;32mI (200578) SSD1306: -_-[0m
+[0;32mI (201808) SSD1306: -_-[0m
+[0;32mI (203038) SSD1306: -_-[0m
+[0;32mI (204268) SSD1306: -_-[0m
+[0;32mI (205498) SSD1306: -_-[0m
+[0;32mI (206728) SSD1306: -_-[0m
+[0;32mI (207958) SSD1306: -_-[0m
+[0;32mI (209188) SSD1306: -_-[0m

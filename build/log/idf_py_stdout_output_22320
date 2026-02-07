@@ -1,0 +1,108 @@
+Command: C:\Users\autoh\.espressif\python_env\idf6.0_py3.13_env\Scripts\python.exe D:\Embedded\esp\esp-idf\tools/idf_monitor.py -p COM9 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace D:\Embedded\esp_project\game_in_heap\build\game_in_heap.elf D:\Embedded\esp_project\game_in_heap\build\bootloader\bootloader.elf --force-color -m 'C:\Users\autoh\.espressif\python_env\idf6.0_py3.13_env\Scripts\python.exe' 'D:\Embedded\esp\esp-idf\tools\idf.py'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4004c98c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5830,len:0x15c4
+load:0x403cbf10,len:0xc6c
+load:0x403ce710,len:0x2fc4
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v6.0-dev-2810-g800f141f94 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jan 20 2026 13:39:47[0m
+[0;32mI (25) boot: chip revision: v0.4[0m
+[0;32mI (26) boot: efuse block revision: v1.3[0m
+[0;32mI (30) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (34) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (37) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Enabling RNG early entropy source...[0m
+[0;32mI (45) boot: Partition Table:[0m
+[0;32mI (48) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (54) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (61) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (67) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (74) boot: End of partition table[0m
+[0;32mI (77) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=09a04h ( 39428) map[0m
+[0;32mI (91) esp_image: segment 1: paddr=00019a2c vaddr=3fc8b200 size=015a0h (  5536) load[0m
+[0;32mI (93) esp_image: segment 2: paddr=0001afd4 vaddr=40380000 size=05044h ( 20548) load[0m
+[0;32mI (103) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=180d4h ( 98516) map[0m
+[0;32mI (122) esp_image: segment 4: paddr=000380fc vaddr=40385044 size=06174h ( 24948) load[0m
+[0;32mI (127) esp_image: segment 5: paddr=0003e278 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (131) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (131) boot: Disabling RNG early entropy source...[0m
+[0;32mI (147) cpu_start: Unicore app[0m
+[0;32mI (156) cpu_start: GPIO 20 and 21 are used as console UART I/O pins[0m
+[0;32mI (156) cpu_start: Pro cpu start user code[0m
+[0;32mI (156) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (158) app_init: Application information:[0m
+[0;32mI (162) app_init: Project name:     game_in_heap[0m
+[0;32mI (166) app_init: App version:      1[0m
+[0;32mI (169) app_init: Compile time:     Jan 21 2026 15:28:34[0m
+[0;32mI (174) app_init: ELF file SHA256:  e11faf233...[0m
+[0;32mI (179) app_init: ESP-IDF:          v6.0-dev-2810-g800f141f94[0m
+[0;32mI (184) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (188) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (192) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (196) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (202) heap_init: At 3FC8D670 len 00032990 (202 KiB): RAM[0m
+[0;32mI (207) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (213) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (219) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (226) spi_flash: detected chip: generic[0m
+[0;32mI (228) spi_flash: flash io: dio[0m
+[0;33mW (231) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (244) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (253) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (259) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (267) main_task: Started on CPU0[0m
+[0;32mI (267) main_task: Calling app_main()[0m
+[0;32mI (1267) SSD1306: INTERFACE is i2c[0m
+[0;32mI (1267) SSD1306: CONFIG_SDA_GPIO=1[0m
+[0;32mI (1267) SSD1306: CONFIG_SCL_GPIO=0[0m
+[0;32mI (1267) SSD1306: CONFIG_RESET_GPIO=-1[0m
+[0;32mI (2267) SSD1306: -_-[0m
+[0;32mI (3267) SSD1306: -_-[0m
+[0;32mI (4267) SSD1306: -_-[0m
+[0;32mI (5267) SSD1306: -_-[0m
+[0;32mI (6267) SSD1306: -_-[0m
+[0;32mI (7267) SSD1306: -_-[0m
+[0;32mI (8267) SSD1306: -_-[0m
+[0;32mI (9267) SSD1306: -_-[0m
+[0;32mI (10267) SSD1306: -_-[0m
+[0;32mI (11267) SSD1306: -_-[0m
+[0;32mI (12267) SSD1306: -_-[0m
+[0;32mI (13267) SSD1306: -_-[0m
+[0;32mI (14267) SSD1306: -_-[0m
+[0;32mI (15267) SSD1306: -_-[0m
+[0;32mI (16267) SSD1306: -_-[0m
+[0;32mI (17267) SSD1306: -_-[0m
+[0;32mI (18267) SSD1306: -_-[0m
+[0;32mI (19267) SSD1306: -_-[0m
+[0;32mI (20267) SSD1306: -_-[0m
+[0;32mI (21267) SSD1306: -_-[0m
+[0;32mI (22267) SSD1306: -_-[0m
+[0;32mI (23267) SSD1306: -_-[0m
+[0;32mI (24267) SSD1306: -_-[0m
+[0;32mI (25267) SSD1306: -_-[0m
+[0;32mI (26267) SSD1306: -_-[0m
+[0;32mI (27267) SSD1306: -_-[0m
+[0;32mI (28267) SSD1306: -_-[0m
+[0;32mI (29267) SSD1306: -_-[0m
+[0;32mI (30267) SSD1306: -_-[0m
+[0;32mI (31267) SSD1306: -_-[0m
+[0;32mI (32267) SSD1306: -_-[0m
+[0;32mI (33267) SSD1306: -_-[0m
+[0;32mI (34267) SSD1306: -_-[0m
+[0;32mI (35267) SSD1306: -_-[0m
+[0;32mI (36267) SSD1306: -_-[0m
+[0;32mI (37267) SSD1306: -_-[0m
+[0;32mI (38267) SSD1306: -_-[0m
+[0;32mI (39267) SSD1306: -_-[0m
+[0;32mI (40267) SSD1306: -_-[0m
+[0;32mI (41267) SSD1306: -_-[0m
+[0;32mI (42267) SSD1306: -_-[0m
+[0;32mI (43267) SSD1306: -_-[0m
+[0;32mI (44267) SSD1306: -_-[0m
+[0;32mI (45267) SSD1306: -_-[0m
+[0;32mI (46267) SSD1306: -_-[0m
